@@ -23,7 +23,4 @@ To minimize level-generation latency and support large maps (`75+` regions), the
 * **`L` Key:** Toggle region ID labels.
 * **`N` Key:** Generate a new puzzle and log generation benchmarks.
 
-## Team Contributions
-* **Member 1:** Graph & Map Grid Generator
-* **Member 2:** Backtracking, Branch & Bound, DP, and D&C Solver Engine
-* **Member 3:** Interactive Game UI & Benchmarking Suite
+
